@@ -1,0 +1,10 @@
+{
+  "name": "travel-agent",
+  "version": "1.0.0",
+  "description": "Agentic travel planner MVP with itinerary generation and booking-style provider wrappers.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  }
+}

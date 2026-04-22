@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voyagent</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div class="eyebrow">Agentic Travel Planner</div>
+        <h1>Plan trips with a Booking.com-style travel copilot.</h1>
+        <p class="hero-copy">
+          Ask in natural language and get a structured itinerary with flights, hotels, restaurants,
+          and deep links you can turn into real booking flows.
+        </p>
+        <form id="planner-form" class="planner-card">
+          <label for="prompt">Trip request</label>
+          <textarea
+            id="prompt"
+            name="prompt"
+            rows="5"
+            placeholder="I want to plan an itinerary for Paris from 1st May to 10th May from India. Please suggest a detailed itinerary with flights, hotels, restaurants, and a comfortable pace."
+          ></textarea>
+          <button type="submit">Generate itinerary</button>
+        </form>
+      </section>
+      <section id="status" class="status"></section>
+      <section id="results" class="results"></section>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+  </html>
